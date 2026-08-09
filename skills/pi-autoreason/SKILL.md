@@ -1,6 +1,7 @@
 ---
 name: pi-autoreason
 description: Run or design Autoreason-style refinement in Pi. Use when refining bounded artifacts, source-grounded PDF/book/manual extractions, PRDs, plans, prompts, or other documents where "do nothing" must remain a first-class option. Avoid for unbounded brainstorming or direct code edits unless a human explicitly accepts the cost and risk.
+disable-model-invocation: true
 ---
 
 # pi-autoreason
